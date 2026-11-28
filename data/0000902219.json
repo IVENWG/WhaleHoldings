@@ -8,8 +8,8 @@
   "style_zh": "",
   "style_en": "",
   "report_period": "2026-09-30",
-  "filing_date": "2026-11-16",
-  "total_value": 560335610260.0,
+  "filing_date": "2026-11-25",
+  "total_value": 564206148900.0,
   "holdings": [
     {
       "Issuer": "NVIDIA CORPORATION",
@@ -477,6 +477,19 @@
       "SoleVoting": 0,
       "SharedVoting": 7184084,
       "NonVoting": 337261,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "EXXONMOBIL HOLDINGS CORP",
+      "Class": "COM SHS",
+      "Cusip": "30233Q108",
+      "Ticker": "XOM",
+      "PutCall": "",
+      "SharesPrnAmount": 16465524,
+      "Value": 2679764033,
+      "SoleVoting": 0,
+      "SharedVoting": 16105779,
+      "NonVoting": 359745,
       "Type": "Shares"
     },
     {
@@ -2118,7 +2131,7 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "SCHWAB CHARLES CORP",
+      "Issuer": "CHARLES SCHWAB CORP (THE)",
       "Class": "COM",
       "Cusip": "808513105",
       "Ticker": "SCHW",
@@ -3106,6 +3119,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "TEVA PHARMACEUTICAL INDS LTD",
+      "Class": "SHS",
+      "Cusip": "M8769Q102",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 10307548,
+      "Value": 408178901,
+      "SoleVoting": 0,
+      "SharedVoting": 8661497,
+      "NonVoting": 1646051,
+      "Type": "Shares"
+    },
+    {
       "Issuer": "MERCADOLIBRE  INC",
       "Class": "COM",
       "Cusip": "58733R102",
@@ -3770,7 +3796,7 @@
     },
     {
       "Issuer": "NEXTPOWER INC",
-      "Class": "CLASS A COM",
+      "Class": "COM",
       "Cusip": "65290E101",
       "Ticker": "NXT",
       "PutCall": "",
@@ -4211,7 +4237,7 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "EQUITY RESIDENTIAL",
+      "Issuer": "VIVMARK RESIDENTIAL",
       "Class": "SH BEN INT",
       "Cusip": "29476L107",
       "Ticker": "EQR",
@@ -4446,7 +4472,7 @@
     },
     {
       "Issuer": "VANGUARD INDEX FDS",
-      "Class": "SMALL CP ETF",
+      "Class": "MRNGSTR SML CAP",
       "Cusip": "922908751",
       "Ticker": "VB",
       "PutCall": "",
@@ -4576,7 +4602,7 @@
     },
     {
       "Issuer": "LIBERTY MEDIA CORP DEL",
-      "Class": "COM LBTY ONE S C",
+      "Class": "COM SER C",
       "Cusip": "531229755",
       "Ticker": "FWONK",
       "PutCall": "",
@@ -6070,7 +6096,7 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "CEMEX SA EURO MTN BE 144A",
+      "Issuer": "CEMEX SAB DE CV",
       "Class": "SPON ADR NEW",
       "Cusip": "151290889",
       "Ticker": "CX",
@@ -6122,7 +6148,7 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "ICICI BANK LIMITED",
+      "Issuer": "ICICI BK LTD",
       "Class": "ADR",
       "Cusip": "45104G104",
       "Ticker": "IBN",
@@ -6652,6 +6678,19 @@
       "SoleVoting": 0,
       "SharedVoting": 1365051,
       "NonVoting": 1066523,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "SK HYNIX INC",
+      "Class": "AMERICAN DEPOSIT",
+      "Cusip": "78392B206",
+      "Ticker": "SKHY",
+      "PutCall": "",
+      "SharesPrnAmount": 570011,
+      "Value": 104967526,
+      "SoleVoting": 0,
+      "SharedVoting": 422471,
+      "NonVoting": 147540,
       "Type": "Shares"
     },
     {
@@ -7279,6 +7318,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "BENDING SPOONS SPA",
+      "Class": "COM SHS",
+      "Cusip": "T19377109",
+      "Ticker": "BSP",
+      "PutCall": "",
+      "SharesPrnAmount": 2504835,
+      "Value": 83461102,
+      "SoleVoting": 0,
+      "SharedVoting": 2419290,
+      "NonVoting": 85545,
+      "Type": "Shares"
+    },
+    {
       "Issuer": "PG&E CORP",
       "Class": "NOTE  4.250%12/0",
       "Cusip": "69331CAL2",
@@ -7290,6 +7342,19 @@
       "SharedVoting": 82504000,
       "NonVoting": 1359000,
       "Type": "Principal"
+    },
+    {
+      "Issuer": "KORSANA BIOSCIENCES INC",
+      "Class": "COM",
+      "Cusip": "23255M303",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 2601096,
+      "Value": 83235072,
+      "SoleVoting": 0,
+      "SharedVoting": 2601096,
+      "NonVoting": 0,
+      "Type": "Shares"
     },
     {
       "Issuer": "CIRRUS LOGIC INC",
@@ -8917,6 +8982,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "ACCELEVATION HOLDINGS CORP",
+      "Class": "COM CL A",
+      "Cusip": "004966107",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 3175651,
+      "Value": 57002935,
+      "SoleVoting": 0,
+      "SharedVoting": 2614506,
+      "NonVoting": 561145,
+      "Type": "Shares"
+    },
+    {
       "Issuer": "AVEPOINT INC",
       "Class": "COM CL A",
       "Cusip": "053604104",
@@ -9320,6 +9398,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "CSQUARE INC",
+      "Class": "COMMON STOCK",
+      "Cusip": "22946R101",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 3260091,
+      "Value": 51542040,
+      "SoleVoting": 0,
+      "SharedVoting": 2515869,
+      "NonVoting": 744222,
+      "Type": "Shares"
+    },
+    {
       "Issuer": "OUTFRONT MEDIA INC",
       "Class": "COM NEW",
       "Cusip": "69007J304",
@@ -9603,6 +9694,19 @@
       "SoleVoting": 0,
       "SharedVoting": 194610,
       "NonVoting": 10581,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "MAREX GROUP LTD",
+      "Class": "ORD",
+      "Cusip": "G5T40M104",
+      "Ticker": "MRX",
+      "PutCall": "",
+      "SharesPrnAmount": 688520,
+      "Value": 48031155,
+      "SoleVoting": 0,
+      "SharedVoting": 500345,
+      "NonVoting": 188175,
       "Type": "Shares"
     },
     {
@@ -10178,6 +10282,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "MARQETA INC",
+      "Class": "CL A COM",
+      "Cusip": "57142B203",
+      "Ticker": "MQ",
+      "PutCall": "",
+      "SharesPrnAmount": 2454255,
+      "Value": 41710063,
+      "SoleVoting": 0,
+      "SharedVoting": 1724875,
+      "NonVoting": 729380,
+      "Type": "Shares"
+    },
+    {
       "Issuer": "ROBERT HALF INC.",
       "Class": "COM",
       "Cusip": "770323103",
@@ -10241,6 +10358,19 @@
       "SharedVoting": 4154512,
       "NonVoting": 0,
       "Type": "Shares"
+    },
+    {
+      "Issuer": "NCL CORP LTD",
+      "Class": "NOTE  0.750% 9/1",
+      "Cusip": "62886HBX8",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 48521000,
+      "Value": 40680670,
+      "SoleVoting": 0,
+      "SharedVoting": 41906000,
+      "NonVoting": 6615000,
+      "Type": "Principal"
     },
     {
       "Issuer": "BREAD FINANCIAL HOLDINGS INC",
@@ -11998,6 +12128,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "OBSIDIAN THERAPEUTICS INC",
+      "Class": "COM",
+      "Cusip": "67448A106",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 1785967,
+      "Value": 24521327,
+      "SoleVoting": 0,
+      "SharedVoting": 1785967,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
       "Issuer": "AMER SPORTS INC",
       "Class": "COM SHS",
       "Cusip": "G0260P102",
@@ -12086,6 +12229,19 @@
       "SoleVoting": 0,
       "SharedVoting": 877941,
       "NonVoting": 177280,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "DUKE ENERGY CORP NEW",
+      "Class": "UNIT 08/01/2029",
+      "Cusip": "26441C881",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 508123,
+      "Value": 24144981,
+      "SoleVoting": 0,
+      "SharedVoting": 500544,
+      "NonVoting": 7579,
       "Type": "Shares"
     },
     {
@@ -12181,7 +12337,7 @@
     },
     {
       "Issuer": "VANGUARD INDEX FDS",
-      "Class": "TOTAL STK MKT",
+      "Class": "MRNGSTR TTL STK",
       "Cusip": "922908769",
       "Ticker": "VTI",
       "PutCall": "",
@@ -12193,7 +12349,7 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "HELIX ENERGY SOLUTIONS GRP I",
+      "Issuer": "HORNBECK OFFSHORE SERVICES I",
       "Class": "COM",
       "Cusip": "42330P107",
       "Ticker": "HLX",
@@ -12463,6 +12619,19 @@
       "SoleVoting": 0,
       "SharedVoting": 160717,
       "NonVoting": 56004,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "DAMORA THERAPEUTICS INC",
+      "Class": "COM SHS",
+      "Cusip": "G2646Y104",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 1058000,
+      "Value": 22514240,
+      "SoleVoting": 0,
+      "SharedVoting": 1058000,
+      "NonVoting": 0,
       "Type": "Shares"
     },
     {
@@ -13061,6 +13230,19 @@
       "SoleVoting": 0,
       "SharedVoting": 606803,
       "NonVoting": 52468,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "ONEOK INC NEW",
+      "Class": "COM",
+      "Cusip": "30609A109",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 241262,
+      "Value": 20572410,
+      "SoleVoting": 0,
+      "SharedVoting": 226221,
+      "NonVoting": 15041,
       "Type": "Shares"
     },
     {
@@ -13987,6 +14169,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "ATTOVIA THERAPEUTICS INC",
+      "Class": "COM",
+      "Cusip": "04987L102",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 1027881,
+      "Value": 17617881,
+      "SoleVoting": 0,
+      "SharedVoting": 915482,
+      "NonVoting": 112399,
+      "Type": "Shares"
+    },
+    {
       "Issuer": "NOMAD FOODS LTD",
       "Class": "USD ORD SHS",
       "Cusip": "G6564A105",
@@ -14169,6 +14364,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "COINBASE GLOBAL INC",
+      "Class": "NOTE        10/0",
+      "Cusip": "19260QAK3",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 20784000,
+      "Value": 17190151,
+      "SoleVoting": 0,
+      "SharedVoting": 19928000,
+      "NonVoting": 856000,
+      "Type": "Principal"
+    },
+    {
       "Issuer": "IMMIX BIOPHARMA INC",
       "Class": "COM",
       "Cusip": "45258H106",
@@ -14245,6 +14453,19 @@
       "SharedVoting": 149448,
       "NonVoting": 59660,
       "Type": "Shares"
+    },
+    {
+      "Issuer": "UPSTART HLDGS INC",
+      "Class": "NOTE         2/1",
+      "Cusip": "91680MAH0",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 26031000,
+      "Value": 16871660,
+      "SoleVoting": 0,
+      "SharedVoting": 26031000,
+      "NonVoting": 0,
+      "Type": "Principal"
     },
     {
       "Issuer": "ALLEGION PLC",
@@ -14598,7 +14819,7 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "BANK MONTREAL MEDIUM",
+      "Issuer": "BANK OF MONTREAL",
       "Class": "COM",
       "Cusip": "063671101",
       "Ticker": "BMO",
@@ -14858,6 +15079,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "CENTERPOINT ENERGY INC",
+      "Class": "NOTE  3.000% 8/0",
+      "Cusip": "15189TBR7",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 14750000,
+      "Value": 14580264,
+      "SoleVoting": 0,
+      "SharedVoting": 14750000,
+      "NonVoting": 0,
+      "Type": "Principal"
+    },
+    {
       "Issuer": "TAL ED GROUP",
       "Class": "SPONSORED ADS",
       "Cusip": "874080104",
@@ -15014,6 +15248,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "ALNYLAM PHARMACEUTICALS INC",
+      "Class": "NOTE         9/1",
+      "Cusip": "02043QAD9",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 15410000,
+      "Value": 14117344,
+      "SoleVoting": 0,
+      "SharedVoting": 14920000,
+      "NonVoting": 490000,
+      "Type": "Principal"
+    },
+    {
       "Issuer": "SUPER GROUP SGHC LIMITED",
       "Class": "ORD SHS",
       "Cusip": "G8588X103",
@@ -15037,6 +15284,19 @@
       "SoleVoting": 0,
       "SharedVoting": 714572,
       "NonVoting": 58164,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "BLOSSOMHILL THERAPEUTICS INC",
+      "Class": "COM",
+      "Cusip": "095130100",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 745847,
+      "Value": 13902588,
+      "SoleVoting": 0,
+      "SharedVoting": 611309,
+      "NonVoting": 134538,
       "Type": "Shares"
     },
     {
@@ -15418,7 +15678,7 @@
     },
     {
       "Issuer": "VANGUARD INDEX FDS",
-      "Class": "MCAP VL IDXVIP",
+      "Class": "MRNGSTR MD CP VA",
       "Cusip": "922908512",
       "Ticker": "VOE",
       "PutCall": "",
@@ -15453,6 +15713,19 @@
       "SoleVoting": 0,
       "SharedVoting": 163224,
       "NonVoting": 78345,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "TECNOGLASS HOLDINGS INC",
+      "Class": "COM SHS",
+      "Cusip": "87877F103",
+      "Ticker": "TGLS",
+      "PutCall": "",
+      "SharesPrnAmount": 370545,
+      "Value": 13161759,
+      "SoleVoting": 0,
+      "SharedVoting": 370545,
+      "NonVoting": 0,
       "Type": "Shares"
     },
     {
@@ -15756,7 +16029,7 @@
     },
     {
       "Issuer": "VANGUARD INDEX FDS",
-      "Class": "MID CAP ETF",
+      "Class": "MRNGSTR MID CAP",
       "Cusip": "922908629",
       "Ticker": "VO",
       "PutCall": "",
@@ -15808,7 +16081,7 @@
     },
     {
       "Issuer": "VANGUARD INDEX FDS",
-      "Class": "GROWTH ETF",
+      "Class": "MRNGSTR GRWT ETF",
       "Cusip": "922908736",
       "Ticker": "VUG",
       "PutCall": "",
@@ -16249,6 +16522,19 @@
       "Type": "Principal"
     },
     {
+      "Issuer": "NEUTRON HOLDINGS INC",
+      "Class": "COM",
+      "Cusip": "64125S104",
+      "Ticker": "LIME",
+      "PutCall": "",
+      "SharesPrnAmount": 384111,
+      "Value": 10820406,
+      "SoleVoting": 0,
+      "SharedVoting": 222151,
+      "NonVoting": 161960,
+      "Type": "Shares"
+    },
+    {
       "Issuer": "PILGRIMS PRIDE CORP",
       "Class": "COM",
       "Cusip": "72147K108",
@@ -16377,6 +16663,19 @@
       "SharedVoting": 317031,
       "NonVoting": 0,
       "Type": "Shares"
+    },
+    {
+      "Issuer": "WIX COM LTD",
+      "Class": "NOTE         9/1",
+      "Cusip": "92940WAF6",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 12690000,
+      "Value": 10525785,
+      "SoleVoting": 0,
+      "SharedVoting": 12360000,
+      "NonVoting": 330000,
+      "Type": "Principal"
     },
     {
       "Issuer": "CRYOPORT INC",
@@ -16834,6 +17133,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "ZSCALER INC",
+      "Class": "NOTE         7/1",
+      "Cusip": "98980GAD4",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 10145000,
+      "Value": 9580178,
+      "SoleVoting": 0,
+      "SharedVoting": 10145000,
+      "NonVoting": 0,
+      "Type": "Principal"
+    },
+    {
       "Issuer": "RIVIAN AUTOMOTIVE INC",
       "Class": "NOTE  3.625%10/1",
       "Cusip": "76954AAD5",
@@ -17251,7 +17563,7 @@
     },
     {
       "Issuer": "VANGUARD WORLD FD",
-      "Class": "MEGA CAP INDEX",
+      "Class": "MRNGSTR CAP ETF",
       "Cusip": "921910873",
       "Ticker": "MGC",
       "PutCall": "",
@@ -17874,6 +18186,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "ELECTRA THERAPEUTICS INC",
+      "Class": "COM",
+      "Cusip": "284825106",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 618687,
+      "Value": 6960230,
+      "SoleVoting": 0,
+      "SharedVoting": 519137,
+      "NonVoting": 99550,
+      "Type": "Shares"
+    },
+    {
       "Issuer": "NCL CORP LTD",
       "Class": "NOTE  0.875% 4/1",
       "Cusip": "62886HBT7",
@@ -18030,6 +18355,19 @@
       "Type": "Principal"
     },
     {
+      "Issuer": "SCRIBE THERAPEUTICS INC",
+      "Class": "COM",
+      "Cusip": "811033109",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 360341,
+      "Value": 6632076,
+      "SoleVoting": 0,
+      "SharedVoting": 309789,
+      "NonVoting": 50552,
+      "Type": "Shares"
+    },
+    {
       "Issuer": "AEVA TECHNOLOGIES INC",
       "Class": "COM NEW",
       "Cusip": "00835Q202",
@@ -18106,6 +18444,19 @@
       "SharedVoting": 50552,
       "NonVoting": 0,
       "Type": "Shares"
+    },
+    {
+      "Issuer": "JBT MAREL CORPORATION",
+      "Class": "NOTE  0.375% 9/1",
+      "Cusip": "477839AE4",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 7244000,
+      "Value": 6350116,
+      "SoleVoting": 0,
+      "SharedVoting": 6319000,
+      "NonVoting": 925000,
+      "Type": "Principal"
     },
     {
       "Issuer": "CROCS INC",
@@ -18210,6 +18561,19 @@
       "SharedVoting": 954419,
       "NonVoting": 0,
       "Type": "Shares"
+    },
+    {
+      "Issuer": "LUMENTUM HLDGS INC",
+      "Class": "NOTE  0.375% 3/1",
+      "Cusip": "55024UAK5",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 1152000,
+      "Value": 6025412,
+      "SoleVoting": 0,
+      "SharedVoting": 1045000,
+      "NonVoting": 107000,
+      "Type": "Principal"
     },
     {
       "Issuer": "SIGMA LITHIUM CORPORATION",
@@ -19487,7 +19851,7 @@
     },
     {
       "Issuer": "VANGUARD INDEX FDS",
-      "Class": "MCAP GR IDXVIP",
+      "Class": "MRNGSTR MD CP GR",
       "Cusip": "922908538",
       "Ticker": "VOT",
       "PutCall": "",
@@ -19798,6 +20162,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "BRAVEHEART BIO INC",
+      "Class": "COM SHS",
+      "Cusip": "10567X101",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 153099,
+      "Value": 3092600,
+      "SoleVoting": 0,
+      "SharedVoting": 151999,
+      "NonVoting": 1100,
+      "Type": "Shares"
+    },
+    {
       "Issuer": "RIGEL PHARMACEUTICALS INC",
       "Class": "COM",
       "Cusip": "766559702",
@@ -20095,6 +20472,19 @@
       "SharedVoting": 17578,
       "NonVoting": 4078,
       "Type": "Shares"
+    },
+    {
+      "Issuer": "TEMPUS AI INC",
+      "Class": "NOTE  0.750% 7/1",
+      "Cusip": "88023BAE3",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 2202000,
+      "Value": 2776861,
+      "SoleVoting": 0,
+      "SharedVoting": 1748000,
+      "NonVoting": 454000,
+      "Type": "Principal"
     },
     {
       "Issuer": "RED ROBIN GOURMET BURGERS IN",
@@ -20734,7 +21124,7 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "FRANKLIN RESOURCES INC",
+      "Issuer": "FRANKLIN TEMPLETON INC",
       "Class": "COM",
       "Cusip": "354613101",
       "Ticker": "BEN",
@@ -21020,6 +21410,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "ALIGHT INC",
+      "Class": "COM SHS CL A",
+      "Cusip": "01626W200",
+      "Ticker": "ALIT",
+      "PutCall": "",
+      "SharesPrnAmount": 203100,
+      "Value": 1811652,
+      "SoleVoting": 0,
+      "SharedVoting": 175962,
+      "NonVoting": 27138,
+      "Type": "Shares"
+    },
+    {
       "Issuer": "CAE INC",
       "Class": "COM",
       "Cusip": "124765108",
@@ -21056,6 +21459,32 @@
       "SoleVoting": 0,
       "SharedVoting": 448,
       "NonVoting": 49927,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "EURONET WORLDWIDE INC",
+      "Class": "NOTE  0.625%10/0",
+      "Cusip": "298736AN9",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 2066000,
+      "Value": 1778929,
+      "SoleVoting": 0,
+      "SharedVoting": 1437000,
+      "NonVoting": 629000,
+      "Type": "Principal"
+    },
+    {
+      "Issuer": "ADI GLOBAL DISTR INC",
+      "Class": "COM SHS",
+      "Cusip": "001026103",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 98875,
+      "Value": 1771840,
+      "SoleVoting": 0,
+      "SharedVoting": 70989,
+      "NonVoting": 27886,
       "Type": "Shares"
     },
     {
@@ -21593,7 +22022,7 @@
     },
     {
       "Issuer": "VANGUARD INDEX FDS",
-      "Class": "SM CP VAL ETF",
+      "Class": "MRNGSTR SML CP V",
       "Cusip": "922908611",
       "Ticker": "VBR",
       "PutCall": "",
@@ -21824,6 +22253,19 @@
       "SharedVoting": 65563,
       "NonVoting": 2332,
       "Type": "Shares"
+    },
+    {
+      "Issuer": "MARA HOLDINGS INC",
+      "Class": "DBCV         8/0",
+      "Cusip": "565788AK2",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 1420000,
+      "Value": 1272433,
+      "SoleVoting": 0,
+      "SharedVoting": 870000,
+      "NonVoting": 550000,
+      "Type": "Principal"
     },
     {
       "Issuer": "OCUGEN INC",
@@ -22240,6 +22682,19 @@
       "SharedVoting": 48437,
       "NonVoting": 24649,
       "Type": "Shares"
+    },
+    {
+      "Issuer": "NEBIUS GROUP N.V.",
+      "Class": "NOTE  1.000% 9/1",
+      "Cusip": "63954QAG1",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 574000,
+      "Value": 1063208,
+      "SoleVoting": 0,
+      "SharedVoting": 374000,
+      "NonVoting": 200000,
+      "Type": "Principal"
     },
     {
       "Issuer": "CARLYLE GROUP INC",
@@ -22749,6 +23204,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "COMMVAULT SYS INC",
+      "Class": "NOTE         9/1",
+      "Cusip": "204166AB8",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 975000,
+      "Value": 920193,
+      "SoleVoting": 0,
+      "SharedVoting": 600000,
+      "NonVoting": 375000,
+      "Type": "Principal"
+    },
+    {
       "Issuer": "ZEBRA TECHNOLOGIES CORPORATI",
       "Class": "CL A",
       "Cusip": "989207105",
@@ -23045,6 +23513,19 @@
       "SoleVoting": 0,
       "SharedVoting": 0,
       "NonVoting": 4140,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "PRIVATE BANCORP OF AMER INC",
+      "Class": "COM",
+      "Cusip": "74274F100",
+      "Ticker": "PBAM",
+      "PutCall": "",
+      "SharesPrnAmount": 9215,
+      "Value": 783736,
+      "SoleVoting": 0,
+      "SharedVoting": 9215,
+      "NonVoting": 0,
       "Type": "Shares"
     },
     {
@@ -23867,6 +24348,19 @@
       "Type": "Shares"
     },
     {
+      "Issuer": "WEST COAST COMMUNITY BANCORP",
+      "Class": "COM",
+      "Cusip": "952170108",
+      "Ticker": "WCCB",
+      "PutCall": "",
+      "SharesPrnAmount": 6078,
+      "Value": 367111,
+      "SoleVoting": 0,
+      "SharedVoting": 6078,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
       "Issuer": "HUNT J B TRANS SVCS INC",
       "Class": "COM",
       "Cusip": "445658107",
@@ -24037,7 +24531,7 @@
     },
     {
       "Issuer": "BEYOND MEAT INC",
-      "Class": "DEBT        10/1",
+      "Class": "DEBT 10.340%10/1",
       "Cusip": "08862EAD1",
       "Ticker": null,
       "PutCall": "",
@@ -24137,6 +24631,19 @@
       "SoleVoting": 0,
       "SharedVoting": 0,
       "NonVoting": 1417,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "BEYOND MEAT INC",
+      "Class": "COM",
+      "Cusip": "08862E307",
+      "Ticker": null,
+      "PutCall": "",
+      "SharesPrnAmount": 28786,
+      "Value": 237772,
+      "SoleVoting": 0,
+      "SharedVoting": 28786,
+      "NonVoting": 0,
       "Type": "Shares"
     },
     {
@@ -24699,5 +25206,5 @@
       "Type": "Shares"
     }
   ],
-  "updated_at": "2026-11-21T06:08:28.006518"
+  "updated_at": "2026-11-28T06:53:45.883487"
 }

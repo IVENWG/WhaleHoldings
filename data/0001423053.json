@@ -107015,19 +107015,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "INDUSTRIAL LOGISTICS PPTYS T",
-      "Class": "COM SHS BEN INT",
-      "Cusip": "456237106",
-      "Ticker": "ILPT",
-      "PutCall": "Call",
-      "SharesPrnAmount": 154800,
-      "Value": 1099080,
-      "SoleVoting": 154800,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "NIOCORP DEVS LTD",
       "Class": "COM NEW",
       "Cusip": "654484609",
@@ -107036,6 +107023,19 @@
       "SharesPrnAmount": 305300,
       "Value": 1099080,
       "SoleVoting": 305300,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "INDUSTRIAL LOGISTICS PPTYS T",
+      "Class": "COM SHS BEN INT",
+      "Cusip": "456237106",
+      "Ticker": "ILPT",
+      "PutCall": "Call",
+      "SharesPrnAmount": 154800,
+      "Value": 1099080,
+      "SoleVoting": 154800,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -111136,19 +111136,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "FIRST TR EXCHANGE TRADED FD",
-      "Class": "DORSY WR MOMNT",
-      "Cusip": "33741L108",
-      "Ticker": "DVOL",
-      "PutCall": "",
-      "SharesPrnAmount": 27513,
-      "Value": 965035,
-      "SoleVoting": 27513,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "GREENE CNTY BANCORP INC",
       "Class": "COM",
       "Cusip": "394357107",
@@ -111157,6 +111144,19 @@
       "SharesPrnAmount": 28807,
       "Value": 965035,
       "SoleVoting": 28807,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "FIRST TR EXCHANGE TRADED FD",
+      "Class": "DORSY WR MOMNT",
+      "Cusip": "33741L108",
+      "Ticker": "DVOL",
+      "PutCall": "",
+      "SharesPrnAmount": 27513,
+      "Value": 965035,
+      "SoleVoting": 27513,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -111292,19 +111292,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "REINSURANCE GROUP AMER INC",
-      "Class": "COM NEW",
-      "Cusip": "759351604",
-      "Ticker": "RGA",
-      "PutCall": "Put",
-      "SharesPrnAmount": 3900,
-      "Value": 960336,
-      "SoleVoting": 3900,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "PHOTRONICS INC",
       "Class": "COM",
       "Cusip": "719405102",
@@ -111313,6 +111300,19 @@
       "SharesPrnAmount": 31200,
       "Value": 960336,
       "SoleVoting": 31200,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "REINSURANCE GROUP AMER INC",
+      "Class": "COM NEW",
+      "Cusip": "759351604",
+      "Ticker": "RGA",
+      "PutCall": "Put",
+      "SharesPrnAmount": 3900,
+      "Value": 960336,
+      "SoleVoting": 3900,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -112969,19 +112969,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "VANGUARD WORLD FD",
-      "Class": "CONSUM DIS ETF",
-      "Cusip": "92204A108",
-      "Ticker": "VCR",
-      "PutCall": "",
-      "SharesPrnAmount": 2524,
-      "Value": 920452,
-      "SoleVoting": 2524,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "GRANITESHARES ETF TR",
       "Class": "2X LONG VRT DAI",
       "Cusip": "38747R512",
@@ -112990,6 +112977,19 @@
       "SharesPrnAmount": 40300,
       "Value": 920452,
       "SoleVoting": 40300,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "VANGUARD WORLD FD",
+      "Class": "CONSUM DIS ETF",
+      "Cusip": "92204A108",
+      "Ticker": "VCR",
+      "PutCall": "",
+      "SharesPrnAmount": 2524,
+      "Value": 920452,
+      "SoleVoting": 2524,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -116271,19 +116271,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "HALLADOR ENERGY COMPANY",
-      "Class": "COM",
-      "Cusip": "40609P105",
-      "Ticker": "HNRG",
-      "PutCall": "Put",
-      "SharesPrnAmount": 60300,
-      "Value": 836361,
-      "SoleVoting": 60300,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "WISDOMTREE TR",
       "Class": "7 10 YR LADDERED",
       "Cusip": "97717Y410",
@@ -116292,6 +116279,19 @@
       "SharesPrnAmount": 17870,
       "Value": 836361,
       "SoleVoting": 17870,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "HALLADOR ENERGY COMPANY",
+      "Class": "COM",
+      "Cusip": "40609P105",
+      "Ticker": "HNRG",
+      "PutCall": "Put",
+      "SharesPrnAmount": 60300,
+      "Value": 836361,
+      "SoleVoting": 60300,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -122112,7 +122112,7 @@
       "Class": "ISHAR INTER ETF",
       "Cusip": "092528207",
       "Ticker": "INMU",
-      "PutCall": "Put",
+      "PutCall": "Call",
       "SharesPrnAmount": 30000,
       "Value": 686700,
       "SoleVoting": 30000,
@@ -122125,7 +122125,7 @@
       "Class": "ISHAR INTER ETF",
       "Cusip": "092528207",
       "Ticker": "INMU",
-      "PutCall": "Call",
+      "PutCall": "Put",
       "SharesPrnAmount": 30000,
       "Value": 686700,
       "SoleVoting": 30000,
@@ -132898,19 +132898,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "SMITH DOUGLAS HOMES CORP",
-      "Class": "COM SHS CL A",
-      "Cusip": "83207R107",
-      "Ticker": "SDHC",
-      "PutCall": "",
-      "SharesPrnAmount": 48728,
-      "Value": 495077,
-      "SoleVoting": 48728,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "NUVEEN AMT FREE QLTY MUN INC",
       "Class": "COM",
       "Cusip": "670657105",
@@ -132919,6 +132906,19 @@
       "SharesPrnAmount": 49757,
       "Value": 495077,
       "SoleVoting": 49757,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "SMITH DOUGLAS HOMES CORP",
+      "Class": "COM SHS CL A",
+      "Cusip": "83207R107",
+      "Ticker": "SDHC",
+      "PutCall": "",
+      "SharesPrnAmount": 48728,
+      "Value": 495077,
+      "SoleVoting": 48728,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -140048,19 +140048,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "ETFIS SER TR I",
-      "Class": "VIRTUS REAVES UT",
-      "Cusip": "26923G806",
-      "Ticker": "UTES",
-      "PutCall": "Call",
-      "SharesPrnAmount": 5600,
-      "Value": 393008,
-      "SoleVoting": 5600,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "NEW MTN FIN CORP",
       "Class": "COM",
       "Cusip": "647551100",
@@ -140069,6 +140056,19 @@
       "SharesPrnAmount": 56793,
       "Value": 393008,
       "SoleVoting": 56793,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "ETFIS SER TR I",
+      "Class": "VIRTUS REAVES UT",
+      "Cusip": "26923G806",
+      "Ticker": "UTES",
+      "PutCall": "Call",
+      "SharesPrnAmount": 5600,
+      "Value": 393008,
+      "SoleVoting": 5600,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -143740,19 +143740,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "CBL & ASSOC PPTYS INC",
-      "Class": "COMMON STOCK",
-      "Cusip": "124830878",
-      "Ticker": "CBL",
-      "PutCall": "Call",
-      "SharesPrnAmount": 6500,
-      "Value": 346840,
-      "SoleVoting": 6500,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "NEOVOLTA INC",
       "Class": "COM",
       "Cusip": "640655106",
@@ -143761,6 +143748,19 @@
       "SharesPrnAmount": 133400,
       "Value": 346840,
       "SoleVoting": 133400,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "CBL & ASSOC PPTYS INC",
+      "Class": "COMMON STOCK",
+      "Cusip": "124830878",
+      "Ticker": "CBL",
+      "PutCall": "Call",
+      "SharesPrnAmount": 6500,
+      "Value": 346840,
+      "SoleVoting": 6500,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -159223,19 +159223,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "VANECK MERK GOLD ETF",
-      "Class": "GOLD SHS",
-      "Cusip": "921078101",
-      "Ticker": "OUNZ",
-      "PutCall": "Put",
-      "SharesPrnAmount": 5100,
-      "Value": 203490,
-      "SoleVoting": 5100,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "CENTURY THERAPEUTICS INC",
       "Class": "COM",
       "Cusip": "15673T100",
@@ -159244,6 +159231,19 @@
       "SharesPrnAmount": 119000,
       "Value": 203490,
       "SoleVoting": 119000,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "VANECK MERK GOLD ETF",
+      "Class": "GOLD SHS",
+      "Cusip": "921078101",
+      "Ticker": "OUNZ",
+      "PutCall": "Put",
+      "SharesPrnAmount": 5100,
+      "Value": 203490,
+      "SoleVoting": 5100,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -159353,19 +159353,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "ANAVEX LIFE SCIENCES CORP",
-      "Class": "COM NEW",
-      "Cusip": "032797300",
-      "Ticker": "AVXL",
-      "PutCall": "Put",
-      "SharesPrnAmount": 100400,
-      "Value": 202808,
-      "SoleVoting": 100400,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "CNB FINL CORP PA",
       "Class": "COM",
       "Cusip": "126128107",
@@ -159374,6 +159361,19 @@
       "SharesPrnAmount": 6094,
       "Value": 202808,
       "SoleVoting": 6094,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "ANAVEX LIFE SCIENCES CORP",
+      "Class": "COM NEW",
+      "Cusip": "032797300",
+      "Ticker": "AVXL",
+      "PutCall": "Put",
+      "SharesPrnAmount": 100400,
+      "Value": 202808,
+      "SoleVoting": 100400,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -163578,19 +163578,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "IMMUNIC INC",
-      "Class": "COM NEW",
-      "Cusip": "4525EP200",
-      "Ticker": "IMUX",
-      "PutCall": "Put",
-      "SharesPrnAmount": 15990,
-      "Value": 148707,
-      "SoleVoting": 15990,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "DOLE PLC",
       "Class": "ORD SHS",
       "Cusip": "G27907107",
@@ -163599,6 +163586,19 @@
       "SharesPrnAmount": 11700,
       "Value": 148707,
       "SoleVoting": 11700,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "IMMUNIC INC",
+      "Class": "COM NEW",
+      "Cusip": "4525EP200",
+      "Ticker": "IMUX",
+      "PutCall": "Put",
+      "SharesPrnAmount": 15990,
+      "Value": 148707,
+      "SoleVoting": 15990,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -167673,19 +167673,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "NEPHROS INC",
-      "Class": "COM",
-      "Cusip": "640671400",
-      "Ticker": "NEPH",
-      "PutCall": "",
-      "SharesPrnAmount": 28124,
-      "Value": 104340,
-      "SoleVoting": 28124,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "ADAPTHEALTH CORP",
       "Class": "COMMON STOCK",
       "Cusip": "00653Q102",
@@ -167694,6 +167681,19 @@
       "SharesPrnAmount": 18500,
       "Value": 104340,
       "SoleVoting": 18500,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "NEPHROS INC",
+      "Class": "COM",
+      "Cusip": "640671400",
+      "Ticker": "NEPH",
+      "PutCall": "",
+      "SharesPrnAmount": 28124,
+      "Value": 104340,
+      "SoleVoting": 28124,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -168817,19 +168817,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "AC IMMUNE SA",
-      "Class": "SHS",
-      "Cusip": "H00263105",
-      "Ticker": "ACIU",
-      "PutCall": "Call",
-      "SharesPrnAmount": 35200,
-      "Value": 92224,
-      "SoleVoting": 35200,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "LEXINFINTECH HLDGS LTD",
       "Class": "ADR",
       "Cusip": "528877103",
@@ -168838,6 +168825,19 @@
       "SharesPrnAmount": 128000,
       "Value": 92224,
       "SoleVoting": 128000,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "AC IMMUNE SA",
+      "Class": "SHS",
+      "Cusip": "H00263105",
+      "Ticker": "ACIU",
+      "PutCall": "Call",
+      "SharesPrnAmount": 35200,
+      "Value": 92224,
+      "SoleVoting": 35200,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -171378,19 +171378,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "WALLBOX NV",
-      "Class": "CLASS A ORD SHS",
-      "Cusip": "N94209124",
-      "Ticker": "WBX",
-      "PutCall": "",
-      "SharesPrnAmount": 24559,
-      "Value": 68028,
-      "SoleVoting": 24559,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "BONE BIOLOGICS CORP",
       "Class": "*W EXP 10/13/202",
       "Cusip": "098070154",
@@ -171401,6 +171388,19 @@
       "SoleVoting": 0,
       "SharedVoting": 0,
       "NonVoting": 17902,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "WALLBOX NV",
+      "Class": "CLASS A ORD SHS",
+      "Cusip": "N94209124",
+      "Ticker": "WBX",
+      "PutCall": "",
+      "SharesPrnAmount": 24559,
+      "Value": 68028,
+      "SoleVoting": 24559,
+      "SharedVoting": 0,
+      "NonVoting": 0,
       "Type": "Shares"
     },
     {
@@ -179971,5 +179971,5 @@
       "Type": "Shares"
     }
   ],
-  "updated_at": "2026-11-21T06:08:17.617829"
+  "updated_at": "2026-11-28T06:53:34.557144"
 }
