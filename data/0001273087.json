@@ -39844,10 +39844,10 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "CAMBRIDGE    ACQUISITION     CORP",
-      "Class": "USD       CL   A  ORD    SHS",
-      "Cusip": "G1871M108",
-      "Ticker": "CAQ",
+      "Issuer": "RMG   ML  SPORTS     HOLDINGS",
+      "Class": "UNIT      06/05/2031",
+      "Cusip": "G7610P120",
+      "Ticker": "SHOTU",
       "PutCall": "",
       "SharesPrnAmount": 500000,
       "Value": 5005000,
@@ -39857,10 +39857,10 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "RMG   ML  SPORTS     HOLDINGS",
-      "Class": "UNIT      06/05/2031",
-      "Cusip": "G7610P120",
-      "Ticker": "SHOTU",
+      "Issuer": "CAMBRIDGE    ACQUISITION     CORP",
+      "Class": "USD       CL   A  ORD    SHS",
+      "Cusip": "G1871M108",
+      "Ticker": "CAQ",
       "PutCall": "",
       "SharesPrnAmount": 500000,
       "Value": 5005000,
@@ -41525,7 +41525,7 @@
       "Class": "COM",
       "Cusip": "91332U101",
       "Ticker": "U",
-      "PutCall": "Call",
+      "PutCall": "Put",
       "SharesPrnAmount": 107400,
       "Value": 4395882,
       "SoleVoting": 0,
@@ -41538,7 +41538,7 @@
       "Class": "COM",
       "Cusip": "91332U101",
       "Ticker": "U",
-      "PutCall": "Put",
+      "PutCall": "Call",
       "SharesPrnAmount": 107400,
       "Value": 4395882,
       "SoleVoting": 0,
@@ -43319,7 +43319,7 @@
       "Class": "COM",
       "Cusip": "714046109",
       "Ticker": "RVTY",
-      "PutCall": "Put",
+      "PutCall": "Call",
       "SharesPrnAmount": 25000,
       "Value": 3822250,
       "SoleVoting": 0,
@@ -43332,7 +43332,7 @@
       "Class": "COM",
       "Cusip": "714046109",
       "Ticker": "RVTY",
-      "PutCall": "Call",
+      "PutCall": "Put",
       "SharesPrnAmount": 25000,
       "Value": 3822250,
       "SoleVoting": 0,
@@ -55405,19 +55405,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "DIREXION  SHARES   ETF  TRUST",
-      "Class": "DAILY       500  2X    ETF",
-      "Cusip": "25459Y165",
-      "Ticker": "SPUU",
-      "PutCall": "",
-      "SharesPrnAmount": 5950,
-      "Value": 1318580,
-      "SoleVoting": 5950,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "NANO   DIMENSION     LTD",
       "Class": "SPONSORD       ADS  NEW",
       "Cusip": "63008G203",
@@ -55426,6 +55413,19 @@
       "SharesPrnAmount": 839860,
       "Value": 1318580,
       "SoleVoting": 839860,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "DIREXION  SHARES   ETF  TRUST",
+      "Class": "DAILY       500  2X    ETF",
+      "Cusip": "25459Y165",
+      "Ticker": "SPUU",
+      "PutCall": "",
+      "SharesPrnAmount": 5950,
+      "Value": 1318580,
+      "SoleVoting": 5950,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -57021,7 +57021,7 @@
       "Class": "COM",
       "Cusip": "45073V108",
       "Ticker": "ITT",
-      "PutCall": "Call",
+      "PutCall": "Put",
       "SharesPrnAmount": 5500,
       "Value": 1110010,
       "SoleVoting": 0,
@@ -57034,7 +57034,7 @@
       "Class": "COM",
       "Cusip": "45073V108",
       "Ticker": "ITT",
-      "PutCall": "Put",
+      "PutCall": "Call",
       "SharesPrnAmount": 5500,
       "Value": 1110010,
       "SoleVoting": 0,
@@ -67512,7 +67512,7 @@
       "Class": "COM",
       "Cusip": "87162W100",
       "Ticker": "SNX",
-      "PutCall": "Call",
+      "PutCall": "Put",
       "SharesPrnAmount": 1500,
       "Value": 385275,
       "SoleVoting": 0,
@@ -67525,7 +67525,7 @@
       "Class": "COM",
       "Cusip": "87162W100",
       "Ticker": "SNX",
-      "PutCall": "Put",
+      "PutCall": "Call",
       "SharesPrnAmount": 1500,
       "Value": 385275,
       "SoleVoting": 0,
@@ -70047,7 +70047,7 @@
       "Class": "CL     A",
       "Cusip": "942749102",
       "Ticker": "WTS",
-      "PutCall": "Put",
+      "PutCall": "Call",
       "SharesPrnAmount": 800,
       "Value": 283344,
       "SoleVoting": 0,
@@ -70060,7 +70060,7 @@
       "Class": "CL     A",
       "Cusip": "942749102",
       "Ticker": "WTS",
-      "PutCall": "Call",
+      "PutCall": "Put",
       "SharesPrnAmount": 800,
       "Value": 283344,
       "SoleVoting": 0,
@@ -71785,19 +71785,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "ADVANTAGE  SOLUTIONS    INC",
-      "Class": "COM    NEW  CL  A",
-      "Cusip": "00791N201",
-      "Ticker": "ADV",
-      "PutCall": "",
-      "SharesPrnAmount": 8311,
-      "Value": 215754,
-      "SoleVoting": 8311,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "WESCO   INTL     INC",
       "Class": "COM",
       "Cusip": "95082P105",
@@ -71808,6 +71795,19 @@
       "SoleVoting": 0,
       "SharedVoting": 0,
       "NonVoting": 600,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "ADVANTAGE  SOLUTIONS    INC",
+      "Class": "COM    NEW  CL  A",
+      "Cusip": "00791N201",
+      "Ticker": "ADV",
+      "PutCall": "",
+      "SharesPrnAmount": 8311,
+      "Value": 215754,
+      "SoleVoting": 8311,
+      "SharedVoting": 0,
+      "NonVoting": 0,
       "Type": "Shares"
     },
     {
@@ -75308,19 +75308,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "ITHAX   ACQUISITION    CORP     III",
-      "Class": "*W     EXP     11/17/203",
-      "Cusip": "G4977S110",
-      "Ticker": "ITHAW",
-      "PutCall": "Call",
-      "SharesPrnAmount": 500000,
-      "Value": 90000,
-      "SoleVoting": 0,
-      "SharedVoting": 0,
-      "NonVoting": 500000,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "BLACK  SPADE      ACQUISITION  III",
       "Class": "*W     EXP     99/99/999",
       "Cusip": "G1154S111",
@@ -75331,6 +75318,19 @@
       "SoleVoting": 0,
       "SharedVoting": 0,
       "NonVoting": 250000,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "ITHAX   ACQUISITION    CORP     III",
+      "Class": "*W     EXP     11/17/203",
+      "Cusip": "G4977S110",
+      "Ticker": "ITHAW",
+      "PutCall": "Call",
+      "SharesPrnAmount": 500000,
+      "Value": 90000,
+      "SoleVoting": 0,
+      "SharedVoting": 0,
+      "NonVoting": 500000,
       "Type": "Shares"
     },
     {
@@ -75816,9 +75816,9 @@
     },
     {
       "Issuer": "SPRING   VY    ACQUISITION       CORP     I",
-      "Class": "*W     EXP     01/22/203",
-      "Cusip": "G8377G113",
-      "Ticker": "SVIVW",
+      "Class": "*W     EXP     09/04/203",
+      "Cusip": "G8377R119",
+      "Ticker": "SVACW",
       "PutCall": "Call",
       "SharesPrnAmount": 100625,
       "Value": 72958,
@@ -75829,9 +75829,9 @@
     },
     {
       "Issuer": "SPRING   VY    ACQUISITION       CORP     I",
-      "Class": "*W     EXP     09/04/203",
-      "Cusip": "G8377R119",
-      "Ticker": "SVACW",
+      "Class": "*W     EXP     01/22/203",
+      "Cusip": "G8377G113",
+      "Ticker": "SVIVW",
       "PutCall": "Call",
       "SharesPrnAmount": 100625,
       "Value": 72958,
@@ -78091,9 +78091,9 @@
     },
     {
       "Issuer": "TEXAS   VENTURES      ACQUISITION        I",
-      "Class": "*W     EXP     04/23/203",
-      "Cusip": "G8772L113",
-      "Ticker": "TVACW",
+      "Class": "*W     EXP     12/31/203",
+      "Cusip": "G8773A124",
+      "Ticker": "TVIVW",
       "PutCall": "Call",
       "SharesPrnAmount": 75000,
       "Value": 16620,
@@ -78104,9 +78104,9 @@
     },
     {
       "Issuer": "TEXAS   VENTURES      ACQUISITION        I",
-      "Class": "*W     EXP     12/31/203",
-      "Cusip": "G8773A124",
-      "Ticker": "TVIVW",
+      "Class": "*W     EXP     04/23/203",
+      "Cusip": "G8772L113",
+      "Ticker": "TVACW",
       "PutCall": "Call",
       "SharesPrnAmount": 75000,
       "Value": 16620,
@@ -79351,5 +79351,5 @@
       "Type": "Shares"
     }
   ],
-  "updated_at": "2026-12-05T06:41:01.225364"
+  "updated_at": "2026-12-12T14:02:25.672437"
 }

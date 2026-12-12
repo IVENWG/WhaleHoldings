@@ -38457,7 +38457,7 @@
       "Class": "COM",
       "Cusip": "009158106",
       "Ticker": "APD",
-      "PutCall": "Put",
+      "PutCall": "Call",
       "SharesPrnAmount": 10000,
       "Value": 2782300,
       "SoleVoting": 10000,
@@ -38470,7 +38470,7 @@
       "Class": "COM",
       "Cusip": "009158106",
       "Ticker": "APD",
-      "PutCall": "Call",
+      "PutCall": "Put",
       "SharesPrnAmount": 10000,
       "Value": 2782300,
       "SoleVoting": 10000,
@@ -47453,7 +47453,7 @@
       "Class": "CL A",
       "Cusip": "968223206",
       "Ticker": "WLY",
-      "PutCall": "Put",
+      "PutCall": "Call",
       "SharesPrnAmount": 25000,
       "Value": 1194000,
       "SoleVoting": 25000,
@@ -47466,7 +47466,7 @@
       "Class": "CL A",
       "Cusip": "968223206",
       "Ticker": "WLY",
-      "PutCall": "Call",
+      "PutCall": "Put",
       "SharesPrnAmount": 25000,
       "Value": 1194000,
       "SoleVoting": 25000,
@@ -51314,7 +51314,7 @@
       "Class": "COM",
       "Cusip": "31620M106",
       "Ticker": "FIS",
-      "PutCall": "Put",
+      "PutCall": "Call",
       "SharesPrnAmount": 25000,
       "Value": 822500,
       "SoleVoting": 25000,
@@ -51327,7 +51327,7 @@
       "Class": "COM",
       "Cusip": "31620M106",
       "Ticker": "FIS",
-      "PutCall": "Call",
+      "PutCall": "Put",
       "SharesPrnAmount": 25000,
       "Value": 822500,
       "SoleVoting": 25000,
@@ -53459,7 +53459,7 @@
       "Class": "COM",
       "Cusip": "477839104",
       "Ticker": "JBTM",
-      "PutCall": "Put",
+      "PutCall": "Call",
       "SharesPrnAmount": 6000,
       "Value": 633540,
       "SoleVoting": 6000,
@@ -53472,7 +53472,7 @@
       "Class": "COM",
       "Cusip": "477839104",
       "Ticker": "JBTM",
-      "PutCall": "Call",
+      "PutCall": "Put",
       "SharesPrnAmount": 6000,
       "Value": 633540,
       "SoleVoting": 6000,
@@ -62230,19 +62230,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "SPARTACUS ACQUISITION CORP I",
-      "Class": "*W EXP 01/30/203",
-      "Cusip": "G8303R118",
-      "Ticker": "TMTSW",
-      "PutCall": "",
-      "SharesPrnAmount": 83333,
-      "Value": 33333,
-      "SoleVoting": 83333,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "SPACE ASSET ACQUISITION CORP",
       "Class": "*W EXP 03/31/203",
       "Cusip": "G8375S119",
@@ -62251,6 +62238,19 @@
       "SharesPrnAmount": 66666,
       "Value": 33333,
       "SoleVoting": 66666,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "SPARTACUS ACQUISITION CORP I",
+      "Class": "*W EXP 01/30/203",
+      "Cusip": "G8303R118",
+      "Ticker": "TMTSW",
+      "PutCall": "",
+      "SharesPrnAmount": 83333,
+      "Value": 33333,
+      "SoleVoting": 83333,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -62815,19 +62815,6 @@
       "Type": "Shares"
     },
     {
-      "Issuer": "CHARLTON ARIA ACQUISITION CO",
-      "Class": "RIGHT 12/31/2026",
-      "Cusip": "G9877L115",
-      "Ticker": "CHARR",
-      "PutCall": "",
-      "SharesPrnAmount": 150000,
-      "Value": 15000,
-      "SoleVoting": 150000,
-      "SharedVoting": 0,
-      "NonVoting": 0,
-      "Type": "Shares"
-    },
-    {
       "Issuer": "TAVIA ACQUISITION CORP",
       "Class": "RIGHT 11/26/2029",
       "Cusip": "G86880146",
@@ -62836,6 +62823,19 @@
       "SharesPrnAmount": 200000,
       "Value": 15000,
       "SoleVoting": 200000,
+      "SharedVoting": 0,
+      "NonVoting": 0,
+      "Type": "Shares"
+    },
+    {
+      "Issuer": "CHARLTON ARIA ACQUISITION CO",
+      "Class": "RIGHT 12/31/2026",
+      "Cusip": "G9877L115",
+      "Ticker": "CHARR",
+      "PutCall": "",
+      "SharesPrnAmount": 150000,
+      "Value": 15000,
+      "SoleVoting": 150000,
       "SharedVoting": 0,
       "NonVoting": 0,
       "Type": "Shares"
@@ -63738,5 +63738,5 @@
       "Type": "Shares"
     }
   ],
-  "updated_at": "2026-12-05T06:41:01.985665"
+  "updated_at": "2026-12-12T14:02:26.105447"
 }
